@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adderly.Top - MakuTweaker</title>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9240026161894199"
+    crossorigin="anonymous"></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-68MY39SKZ9"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-68MY39SKZ9');
+    </script>
+    <meta property="og:image" content="https://adderly.top/images/favicon.png">
+    <link rel="icon" href="images/favicon.png">
+    <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="base.css">
+
+    <script>
+        const toggleDisplay = (el, condition, display) => el.style.display = condition ? display : 'none';
+        let existingNews = new Map();
+    </script>
+
+    <meta property="og:title" content="Скачать MakuTweaker">
+    <meta property="og:keywords" content="adderly, adderlyfun, adderly top, adderly fun, аддерли топ, аддерлитоп, марк аддерли, аддерли, аддерли фан, сборки от аддерли, makutweaker, MakuTweaker, makuadarii, софт от аддерли, программы аддерли, maku, программы от аддерли, макутвикер, твикер, твикеры, твикер для виндовс">
+    <meta property="og:description" content="Скачать MakuTweaker от Марка Аддерли">
+    <meta name="description" content="Скачать MakuTweaker от Марка Аддерли">
+    <meta name="keywords" content="adderly, adderlyfun, adderly top, adderly fun, аддерли топ, аддерлитоп, марк аддерли, аддерли, аддерли фан, сборки от аддерли, makutweaker, MakuTweaker, makuadarii, софт от аддерли, программы аддерли, maku cherrywave, maku, программы от аддерли, макутвикер, твикер, твикеры, твикер для виндовс">
+    <meta property="og:image" content="images/favicon.png">
+    <style>
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 5px;
+}
+
+h1 {
+    margin-top: 30px;
+    font-size: clamp(20px, 2.5vw, 32px);
+}
+
+h2 {
+    font-size: clamp(16px, 2vw, 24px);
+}
+
+p {
+    font-size: clamp(14px, 1.5vw, 18px);
+}
+.slider-container {
+  position: relative;
+  width: 80%;max-width: 2000px;
+  margin: 10px auto;
+  border-radius: 25px;
+  overflow: hidden;
+  background-color: #191919;
+  transition: all 0.3s ease;
+}
+
+.slides-wrapper {
+  overflow: hidden;
+  width: 100%;
+}
+
+.slides {
+  display: flex;
+  transition: transform 0.6s ease-in-out;
+}
+
+.slide {
+  min-width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.slide img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  border-radius: 20px;
+}
+
+.slider-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  color: #fff;
+  font-size: 1.8rem;
+  border-radius: 50%;
+  cursor: pointer;
+  z-index: 2;
+  background-color: #191919;
+  height: 45px;
+  width: 45px;
+}
+
+.slider-btn.prev {
+  left: 10px;
+}
+.slider-btn.next {
+  right: 10px;
+}
+
+.slide-counter {
+  position: absolute;
+  bottom: 15px;
+  right: 20px;
+  background-color: #191919;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.95rem;
+  color: #fff;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+.accordion-container {margin: 0 auto;width: 80%;max-width: 2000px;}
+
+.accordion {
+    background-color: #2e2e2e;
+    color: white;
+    cursor: pointer;
+    padding: 10px;
+    margin: 0 auto;
+    width: 100%;
+    text-align: center;
+    border: none;
+    outline: none;
+    font-size: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background-color 0.4s ease;
+    border-radius: 10px;
+    justify-content: center;
+    position: relative;
+
+}
+
+.accordion::after {
+    content: '\002B';
+    color: white;
+    right: 20px;
+    position: absolute;
+}
+
+.accordion.active::after {
+    content: "\2212";
+    color: white;
+}
+
+.panel {
+    border-radius: 10px;
+    background-color: #191919;
+    padding: 0 18px;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: max-height 0.4s ease, opacity 0.4s ease;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.panel.open {
+    max-height: 500px;
+    opacity: 1;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(250px, 350px));
+    margin-top: 20px;
+    margin-bottom: 30px;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.buttons a {
+    color: #ffffff;
+    text-decoration: none;
+    background-color: #191919;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+    transition: 0.1s linear;
+    font-size: clamp(14px, 1.2vw, 18px);
+    padding: 0 20px;
+}
+
+.buttons a:hover {
+    box-shadow:
+        0 0 0 4px #3c82f8;
+}
+
+.buttons a:last-child:nth-child(odd) {
+    grid-column: 1 / 3;
+}
+
+
+
+.buttons a:last-child:nth-child(odd) {
+    grid-column: 1 / 3;
+}
+@media (max-width: 768px) {
+  .slider-container {
+    width: 95%;
+    border-radius: 20px;
+  }
+  .accordion-container{width: 95%;}
+  .slider-btn {
+    font-size: 1.6rem;
+  }
+  .slide-counter {
+    font-size: 0.85rem;
+  }
+      .slider-container {
+        width: 95%;
+        border-radius: 20px;
+    }
+    
+    .accordion-container {
+        width: 95%;
+    }
+    
+    .slider-btn {
+        font-size: 1.6rem;
+    }
+    
+    .slide-counter {
+        font-size: 0.85rem;
+    }
+    
+    .buttons {
+        grid-template-columns: 1fr;
+        width: 90%;
+        gap: 10px;
+    }
+    
+    .buttons a {
+        height: 50px;
+        font-size: 14px;
+    }
+    
+    .buttons a:last-child:nth-child(odd) {
+        grid-column: 1;
+    }
+    
+    .accordion {
+        font-size: 18px;
+    }
+}
+    </style>
+</head>
+<body>
+<header>
+    <a href="index" class="logo">
+        <img src="images/favicon.png" alt="MakuT" class="site-icon">Adderly.top
+    </a>
+        <nav>
+            <ul>
+                <li><a href="builds">Сборки</a></li>
+                <li><a href="makutweaker">MakuTweaker</a></li>
+                <li><a href="support">Поддержать</a></li>
+            </ul>
+        </nav>
+        <img src="icons/burger.svg" alt="Меню" id="burger">
+</header>
+
+<main>
+    <h1>Скачать MakuTweaker</h1>
+    <p>MakuTweaker позволяет очень гибко и эластично настроить вашу систему под себя,<br>
+включая удаление неудаляемых приложений, а также различные параметры реестра,<br>
+которые недоступны простым пользователям!</p>
+            <div class="slider-container">
+  <button class="slider-btn prev">&lt;</button>
+
+  <div class="slides-wrapper">
+    <div class="slides">
+      <div class="slide"><img src="images/makut/makut1.png" alt="Слайд 1"></div>
+      <div class="slide"><img src="images/makut/makut2.png" alt="Слайд 2"></div>
+      <div class="slide"><img src="images/makut/makut3.png" alt="Слайд 3"></div>
+      <div class="slide"><img src="images/makut/makut4.png" alt="Слайд 4"></div>
+      <div class="slide"><img src="images/makut/makut5.png" alt="Слайд 5"></div>
+      <div class="slide"><img src="images/makut/makut6.png" alt="Слайд 6"></div>
+      <div class="slide"><img src="images/makut/makut7.png" alt="Слайд 7"></div>
+      <div class="slide"><img src="images/makut/makut8.png" alt="Слайд 8"></div>
+      <div class="slide"><img src="images/makut/makut9.png" alt="Слайд 9"></div>
+      <div class="slide"><img src="images/makut/makut10.png" alt="Слайд 13"></div>
+      <div class="slide"><img src="images/makut/makut11.png" alt="Слайд 10"></div>
+      <div class="slide"><img src="images/makut/makut12.png" alt="Слайд 11"></div>
+      <div class="slide"><img src="images/makut/makut13.png" alt="Слайд 12"></div>
+      <div class="slide"><img src="images/makut/makut14.png" alt="Слайд 14"></div>
+      
+    </div>
+  </div>
+  <button class="slider-btn next">&gt;</button>
+  <div class="slide-counter">
+    <span id="current-slide">1</span> / <span id="total-slides">14</span>
+  </div>
+</div>
+<div class="accordion-container">
+    <button class="accordion">Системные требования</button>
+    <div class="panel">
+        <div style="text-align: left; padding-left: 20px;">
+            <h1>Системные требования</h1>
+                •  Для запуска программы нужна Windows 10 1809 (2018) и библиотека NET Core 8.0<br>
+                •  Для полного функционала нужна Windows 11 22H2.<br><br>
+        </div>
+    </div>
+</div>
+
+<div class="accordion-container">
+    <button class="accordion">Что нового в новейшем обновлении 5.0?</button>
+    <div class="panel">
+        <div style="text-align: left; padding-left: 20px;">
+            <br>
+                            <h1>Что нового в MakuTweaker 5.0?</h1>
+Спустя 4 месяца тишины - представляю вам MakuTweaker 5.0!<br><br>
+
+Новые функции:<br>
+• Новая вкладка - Информация о ПК!<br>
+Это практически полная замена CPU-Z для простого человека - название процессора, количество ядер, потоков, базовая частота, кэш 3 уровня, базовые данные про ОЗУ, BIOS, видеокарты и SSD, которые можно будет выбирать если у вас их несколько!<br>
+• Новая вкладка - Компоненты Windows.<br>
+Очередная расчистка вкладки "Система и восстановление". В новую вкладку вошли установки DirectPlay и NET Framerwork, включение старого просмотрщика фото, сброс кэша WinSXS, включение скриптов Powershell...<br>
+и новая функция - "Отключение всплывающего окна Xbox Game DVR! Та самая вещь, которая нужна для пользователей LTSC редакции которые играют в игры.<br>
+• Новая функция - бенчмарк! На вкладке "Информация о ПК" вы сможете протестировать свой процессор в одноядерном и многопоточном тесте и сравнить его с чужими результатами на сайте!<br>
+• На вкладке "Персонализация" появилась функция "Добавить кнопку *Завершить задачу* на панели задач", которая позволит завершать процессы нажав на ПКМ по программе.<br>
+<br><br>
+Изменения/Исправления:<br>
+• Удалена галочка на вкладке "Таймер выключения", так как в ней не было нужды<br>
+• На вкладке "Windows Update" в комбобоксе выбора версии для блокировки, теперь логически отображаются только та же версия, и версии выше текущей<br>
+• На вкладке "Быстрая настройка Windows" была удалена галочка "Отключить SmartScreen" и "Очистить Кэш Windows Update", чтобы не мешать системе на случай первого запуска<br>
+• На вкладке "Система и восстановление" параметры были отсортированы по полезности и популярности<br>
+• На некоторых вкладках была удалена пара бесполезных или неактуальных функций для Windows 11 24H2/25H2<br>
+• Различные исправления локализаций на вкладке "Проводник" и "Активация Windows"<br>
+• На вкладке "Система и восстановление", при включении функции "Отключить SmartScreen", теперь и отключается ошибка о "неизвестном издателе"<br>
+• Различные исправления на вкладке "Контекстное меню"<br>
+<br><br>
+Ну и изменения непосредственно в MakuTweaker!<br>
+Куча исправлений багов, несостыковок, и самое главное - новая поддержка тем!<br>
+Теперь MakuTweaker можно кастомизировать: Если раньше стандартной композицией была "Альтернативная Мика", то теперь можно установить и обычную "Мику", и даже "Акрил" как на кадре, который перенимает фон с рабочего стола!<br>
+Ну а так же, MakuTweaker стал выше за счёт добавления новой вкладки! Теперь ещё больше контента будет помещаться в одну область, что улучшит опыт использования :)<br><br>
+        </div>
+    </div>
+</div>
+<div class="accordion-container">
+    <button class="accordion">Обновление MakuTweaker 4.3.0</button>
+    <div class="panel">
+        <div style="text-align: left; padding-left: 20px;">
+                <h1>Что нового в MakuTweaker 4.3.0?</h1>
+Новое обновление MakuTweaker 4.3.0!<br>
+Была проведена большая работа добавлению функций в которых действительно нуждались люди!
+<br><br>
+• Был обновлён порядок вкладок в программе! Теперь они отсортированы по важности и по популярности, а так же по виду. В самом начале титульный "Проводник", далее настройка центра обновлений, затем крупнейшая вкладка "Система и восстановление", удаляющее встроенный мусор "Удаление UWP приложения", дальше различные вкладочки... А в конце, серьёзные вкладки типа Активатора, установки приложений, и таймер выключения! 
+<br><br>
+• Был наведён порядок и в разделе "Удаление UWP приложений"! Теперь, мусорные UWP отсортированы по какой либо важности. Слева находятся только сугубо похороненные приложения которые отключены или заброшены компанией Microsoft. Посередине по прежнему вполне терпимые, и к ним прибавилась возможность удалить Outlook!
+<br><br>
+• Вкладка "Активация Windows" была полезно обновлена! Добавлена активация Microsoft Office, а так же упрощена активация с помощью KMS! Так же, был исправлен вывод об ошибке в случае неудачи, теперь всё снова корректно и понятно отображается. А ещё, были удалены мёртвые сервера.
+<br><br>
+ • На вкладке "Система и восстановление", в опции "Отключить контроль учётных записей" было добавлено предупреждение о том, что на Windows 11 будет переставать работать Drag-and-Drop на панели задач. MakuTweaker никогда к этому не имел отношения, и проблема не связана с ним. Поэтому, если вы замечали это и вам не нравилось, попробуйте включить функцию обратно. Помимо этого, эта галочка была обновлена. Теперь при активации будет включаться дополнительный параметр реестра отключающий надоедливое предупреждение о подписях издателя файла!
+<br><br>
+• На этой же вкладке была добавлена функция "Включить сторонние скрипты PowerShell".
+<br><br>
+• Теперь запуск MakuTweaker запрещён на Windows 7, Windows 8.1, и Windows 10 1507. Запуск на этих версиях будет предлагать установить новенькую MakuTweaker Legacy Windows Edition, лёгкую и маленькую специально разработанную для Windows 7 и 8!<br><br>
+        </div>
+    </div>
+</div>
+
+<div class="accordion-container">
+    <button class="accordion">Обновление MakuTweaker 4.2.0</button>
+    <div class="panel">
+        <div style="text-align: left; padding-left: 20px;">
+                <h1>Что нового в MakuTweaker 4.2.0?</h1>
+Спустя полгода MakuTweaker наконец получил обновление — версия 4.2.0!
+<br><br>
+• Теперь MakuTweaker запоминает последнюю открытую вкладку. Это особенно удобно для тех, кто часто меняет один и тот же твик.
+<br><br>
+• Добавлена поддержка Windows 11 25H2. Поскольку Microsoft — это настоящая контора солнышек, на вкладке «Меню Пуск и Панель задач» в этой версии будут скрыты три параметра: управление миниатюрами на панели задач (так как они больше не работают) и скрытие виджетов. На Windows 10, в свою очередь, скрываются неподдерживаемые твики.
+<br><br>
+• Немного обновлена самая важная вкладка — Windows Update. Очистка кэша теперь перенесена туда, а переключатели размещены в нижней части, чтобы самое важное всегда было наверху.
+<br><br>
+• На вкладке «Удаление UWP-приложений» теперь можно удалять Будильники — это будет полезно пользователям Windows 10.
+<br><br>
+• Вкладка «Система и восстановление» получила большое обновление! Среди нововведений:
+<br>
+Добавлена возможность отключения таймера спящего режима и отключения дисплея;
+<br>
+Добавлена функция отключения файла подкачки системы;
+<br>
+Добавлена опция отключения компонента Virtualization-based Security.
+<br><br>
+• Раздел «Разное» был расформирован. Три функции из него перенесены во вкладку «Система и восстановление» — это отключение SmartScreen, UAC и горячих клавиш. Остальные перемещены в «Персонализацию».
+<br><br>
+• Была переделана страница «Персонализация». Туда были перенесены две галочки настроек загрузчика - скрытия логотипа Windows и её анимации загрузки, "Отображение супер-подробных сведений о системе", и появились две новые галочки которые будут полезны людям без активации системы - "Включить тёмную тему", и "Отключить прозрачность".
+<br><br>
+• Вместо расформированного раздела появилась новая вкладка, которую просили многие пользователи!
+Вкладка «Установка приложений» — именно там теперь можно установить самые необходимые программы: Google Chrome, Telegram, 7-Zip, Steam, медиаплееры и многое другое!<br><br>
+        </div>
+    </div>
+</div>
+
+
+<div class="accordion-container">
+    <button class="accordion">Обновление MakuTweaker 4.1.0</button>
+    <div class="panel">
+        <div style="text-align: left; padding-left: 20px;">
+                <h1>Что нового в MakuTweaker 4.1.0?</h1><br>
+Обновление MakuTweaker - 4.1.0!<br>
+• На вкладке "Проводник" появилась функция "Скрытие дисков"<br>
+• На вкладке "Система и восстановление" появились две новые функции - Отключение гибернации,<br>а так же отключение изоляции ядра<br>
+• В некоторых вкладках кнопки после применения теперь блокируются, чтобы не путать пользователей<br>
+• Были исправлены уведомления требующие перезагрузку системы<br>
+• Был исправлен баг на вкладке удаления UWP приложений, где после применения все галочки блокировались или ничего не удалялось<br>
+• На русском языке вкладка "Телеметрия" была переименована в "Отключение телеметрии", а при нажатии "Отключить всю телеметрию", теперь включаются все галочки.<br>
+• Была исправлена привязка локализаций<br><br>
+        </div>
+    </div>
+</div>
+
+
+<h1 style="padding-top: 20px;">Скачать MakuTweaker</h1>
+<div class="buttons">
+  <a href="https://github.com/AdderlyMark/adderly.github.io/raw/main/soft/MakuTweaker%20Setup.exe">Скачать MakuTweaker</a>
+  <a href="https://t.me/Maku_Library/103">Скачать для Windows 7 и 8.1</a>
+  <a href="https://adderly.top/makubench">Посмотреть результаты MakuBench</a>
+</div>
+
+</main>
+<footer>
+        <a href="https://t.me/adderly324" class="social-link" target="_blank" rel="noopener noreferrer">
+            <img src="icons/tg.png" alt="Telegram Icon" class="social-icon">
+        </a>
+        <a href="https://youtube.com/@MakuAdarii" class="social-link" target="_blank" rel="noopener noreferrer">
+            <img src="icons/yt.png" alt="YouTube Icon" class="social-icon">
+        </a>
+        <a href="https://www.boosty.to/adderly" class="social-link" target="_blank" rel="noopener noreferrer">
+            <img src="icons/boosty.png" alt="Boosty Icon" class="social-icon">
+        </a>
+        <p id="trademark">© 2025 Adderly.Top // Марк Аддерли</p>
+    </footer>
+</div>
+<script src="burger.js"></script>
+<script src="slider.js"></script>
+<script>
+    document.querySelectorAll('.accordion').forEach((accordion, index) => {
+        if (index === 0) {
+            const panel = accordion.nextElementSibling;
+            accordion.classList.add('active');
+            panel.classList.add('open');
+            panel.style.maxHeight = panel.scrollHeight + "px";
+        }
+        
+        accordion.addEventListener('click', function() {
+            const panel = this.nextElementSibling;
+            panel.classList.toggle('open');
+            this.classList.toggle('active');
+            
+            if (panel.style.maxHeight) {
+                panel.style.maxHeight = null;
+            } else {
+                panel.style.maxHeight = panel.scrollHeight + "px";
+            }
+        });
+    });
+</script>
+</body>
+</html>

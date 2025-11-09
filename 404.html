@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="images/favicon.png" type="image/x-icon">
+    <title>Adderly.Top - 404</title>
+    <meta property="og:image" content="https://adderly.top/images/favicon.png">
+    <link rel="icon" href="images/favicon.png">
+    <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+    <link rel="stylesheet" href="base.css">
+    <style>
+        main {
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            gap: 20px;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        main video {
+            width: 200px;
+            height: 200px;
+            border-radius: 100%;
+            object-fit: cover;
+        }
+        
+        main h1 {
+            margin-top: 30px;
+            font-size: 32px;
+        }
+        
+        main a {
+            width: 250px;
+            height: 50px;
+            color: #fff;
+            text-decoration: none;
+            background-color: #191919;
+            border-radius: 12px;
+            display: flex;
+            text-align: center;
+            justify-content: center;
+            align-items: center;
+            font-size: 14px;
+            transition: 0.1s linear;
+            padding: 0 15px;
+        }
+        
+        main a:hover {
+            box-shadow: 0 0 0 4px #3c82f8;
+        }
+        
+        @media (max-width: 768px) {
+            main {
+                gap: 15px;
+                padding: 15px;
+            }
+            
+            main video {
+                width: 180px;
+                height: 180px;
+            }
+            
+            main h1 {
+                margin-top: 20px;
+                font-size: 28px;
+            }
+            
+            main a {
+                width: 100%;
+                max-width: 280px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            main {
+                gap: 12px;
+                padding: 10px;
+            }
+            
+            main video {
+                width: 150px;
+                height: 150px;
+            }
+            
+            main h1 {
+                margin-top: 15px;
+                font-size: 24px;
+            }
+            
+            main a {
+                width: 90%;
+                max-width: 250px;
+                height: 55px;
+                font-size: 13px;
+            }
+        }
+        
+        @media (max-width: 360px) {
+            main video {
+                width: 130px;
+                height: 130px;
+            }
+            
+            main h1 {
+                font-size: 20px;
+            }
+            
+            main a {
+                width: 95%;
+                height: 50px;
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <a href="index" class="logo">
+        <img src="images/favicon.png" alt="MakuT" class="site-icon">Adderly.top
+    </a>
+        <nav>
+            <ul>
+                <li><a href="builds">Сборки</a></li>
+                <li><a href="makutweaker">MakuTweaker</a></li>
+                <li><a href="support">Поддержать</a></li>
+            </ul>
+        </nav>
+        <img src="icons/burger.svg" alt="Меню" id="burger">
+</header>
+<main>
+<h1>Страница не найдена!</h1>
+        <video autoplay loop muted playsinline>
+    <source src="images/seal.gif.mp4" type="video/mp4">
+    Если здесь нет тюленя, ваш браузер не поддерживает его :(
+</video>
+<a href="index">Вернуться на главную страницу</a>
+</main>
+<footer>
+        <a href="https://t.me/adderly324" class="social-link" target="_blank" rel="noopener noreferrer">
+            <img src="icons/tg.png" alt="Telegram Icon" class="social-icon">
+        </a>
+        <a href="https://youtube.com/@MakuAdarii" class="social-link" target="_blank" rel="noopener noreferrer">
+            <img src="icons/yt.png" alt="YouTube Icon" class="social-icon">
+        </a>
+        <a href="https://www.boosty.to/adderly" class="social-link" target="_blank" rel="noopener noreferrer">
+            <img src="icons/boosty.png" alt="Boosty Icon" class="social-icon">
+        </a>
+        <p id="trademark">© 2025 Adderly.Top // Марк Аддерли</p>
+    </footer>
+<script src="burger.js"></script>
+</body>
+</html>
